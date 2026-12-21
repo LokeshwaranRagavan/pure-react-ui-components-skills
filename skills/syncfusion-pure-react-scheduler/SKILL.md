@@ -7,7 +7,7 @@ description: >
   the Scheduler's theme (Bootstrap, Material, Tailwind)"
 metadata:
   author: "Syncfusion Inc"
-  version: "34.1.29"
+  version: "36.1.28"
 ---
 
 # React Scheduler (Syncfusion)
